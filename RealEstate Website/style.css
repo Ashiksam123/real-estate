@@ -1,0 +1,13 @@
+body {
+  background: #f8f9fa;
+}
+
+#map {
+  height: 450px;
+  width: 100%;
+}
+
+.property-card img {
+  height: 180px;
+  object-fit: cover;
+}
